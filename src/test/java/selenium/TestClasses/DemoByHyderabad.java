@@ -9,5 +9,17 @@ public class DemoByHyderabad {
 		
 		System.out.println("This is a print message from Hyderabad and changes done1");
 	}
+	
+	@Test
+	public void printHyd2() {
+		
+		System.out.println("This is a print message from Hyderabad and changes done1");
+	}
+	
+	@Test
+	public void printHyd3() {
+		
+		System.out.println("This is a print message from Hyderabad and changes done1");
+	}
 
 }
