@@ -9,5 +9,11 @@ public class DemoTestBengalore2 {
 		
 		System.out.println("This is the change from git Bengalore");
 	}
+	
+	@Test
+	public void print7() {
+		
+		System.out.println("This is the change from git Bengalore");
+	}
 
 }
